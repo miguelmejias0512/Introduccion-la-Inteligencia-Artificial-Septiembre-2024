@@ -1,1 +1,1 @@
-# Introducci-n-la-Inteligencia-Artificial-Septiembre-2024
+# Introducción-la-Inteligencia-Artificial-Septiembre-2024
